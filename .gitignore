@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Editors
+.vscode/
+.idea/
+
+# Local temp / logs
+tmp/
+*.log
+
+# Archives other than packaged skills
+*.zip
+
+# OS / misc
+Thumbs.db
